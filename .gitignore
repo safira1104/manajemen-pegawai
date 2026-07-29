@@ -1,0 +1,9 @@
+# Mengabaikan virtual environment
+venv/
+
+# Mengabaikan file cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan database lokal (opsional, tapi disarankan)
+db.sqlite3
